@@ -1,1 +1,3 @@
-Welcome to the YouTubeIDParser wiki!
+Welcome!
+
+[Documentation](https://github.com/colinkiama/YouTubeIDParser/wiki/Documentation)
